@@ -10,6 +10,6 @@ JPanel jp = new JPanel();
 jp.add(Text);
 jf.add(jp);`
 
-Also usefull: setting up windows size, Windows default close Operation, panels vor Text prefendedSize.
+Also usefull: setting up windows size, windows default close Operation, panels and texts prefendedSize.
 
 
